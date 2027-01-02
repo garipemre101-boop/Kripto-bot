@@ -47,17 +47,17 @@
  },
  "gorulen": [],
  "fiyat": {
-  "BTC-USD": 49145.79,
-  "ETH-USD": 1618.15,
-  "SOL-USD": 60.89,
-  "XRP-USD": 0.7515,
-  "AVAX-USD": 5.66,
-  "LINK-USD": 7.561
+  "BTC-USD": 47320.01,
+  "ETH-USD": 1548.18,
+  "SOL-USD": 58.56,
+  "XRP-USD": 0.7291,
+  "AVAX-USD": 5.408,
+  "LINK-USD": 7.208
  },
  "son_arastirma": 1798745487.811077,
  "bol": 1775090315,
  "gun": [
-  "2027-01-01",
+  "2027-01-02",
   10000.0
  ],
  "hafta": [
